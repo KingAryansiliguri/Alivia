@@ -1342,13 +1342,15 @@ async function main() {
   await db.setting.createMany({
     data: [
       { key: "institute_name", value: "Northern Skill Institute Siliguri" },
-      { key: "tagline", value: "Learn Skills • Build Careers • Shape Your Future" },
-      { key: "address", value: "2nd Floor, Sevoke Road, Near City Centre, Siliguri, Darjeeling, West Bengal 734001" },
-      { key: "phone", value: "+91 353 250 4100" },
-      { key: "whatsapp", value: "+91 98765 43210" },
-      { key: "email", value: "admissions@nsisiliguri.edu.in" },
-      { key: "offer_banner", value: "Early-bird scholarship ₹2,000 on selected 2026 diplomas — apply before 15 Sep" },
-      { key: "hero_kicker", value: "Siliguri • Darjeeling • West Bengal" },
+      { key: "tagline", value: "Your Gateway to Higher Education & Professional Skills" },
+      { key: "address", value: "2/1, Gopa Sarkar Street, Baghajatin Colony, Siliguri, Darjeeling, West Bengal 734003" },
+      { key: "phone", value: "+91 85091 95848" },
+      { key: "whatsapp", value: "+91 85091 95848" },
+      { key: "email", value: "thevoiceofsiliguri@gmail.com" },
+      { key: "website", value: "https://sites.google.com/view/www-northernskillinstitute-com/home" },
+      { key: "facebook", value: "https://www.facebook.com/profile.php?id=61593004019053" },
+      { key: "offer_banner", value: "Admissions open — UG & PG, paramedical, computer, spoken English & skill courses. Call / WhatsApp 85091 95848" },
+      { key: "hero_kicker", value: "Baghajatin Colony • Siliguri • Darjeeling" },
     ],
   });
 

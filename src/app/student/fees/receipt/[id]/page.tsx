@@ -31,7 +31,7 @@ export default function ReceiptPage({ params }: { params: { id: string } }) {
           <div><dt className="text-slate-500">Status</dt><dd>{p.status}</dd></div>
           <div className="col-span-2"><dt className="text-slate-500">Amount</dt><dd className="font-display text-3xl">{inr(p.amount)}</dd></div>
         </dl>
-        <p className="mt-6 text-[11px] text-slate-400">This is a computer-generated receipt. Gateway: {p.gateway}. For GST invoice request accounts@nsisiliguri.edu.in.</p>
+        <p className="mt-6 text-[11px] text-slate-400">This is a computer-generated receipt. Gateway: {p.gateway}. For a GST invoice write to thevoiceofsiliguri@gmail.com.</p>
       </div>
       <div className="mt-4 flex gap-2 no-print">
         <Button onClick={() => window.print()}>Print / PDF</Button>

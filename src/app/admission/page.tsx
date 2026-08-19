@@ -20,7 +20,7 @@ export default function AdmissionPage() {
         <div className="nsi-container">
           <p className="nsi-kicker text-nsi-sand">Admissions 2026</p>
           <h1 className="mt-2 font-display text-4xl">Join Northern Skill Institute Siliguri</h1>
-          <p className="mt-3 max-w-2xl text-white/70">A transparent, mobile-first admission desk. No queue at the counter unless you want to visit us on Sevoke Road.</p>
+          <p className="mt-3 max-w-2xl text-white/70">A transparent, mobile-first admission desk. Visit us at Gopa Sarkar Street, Baghajatin Colony, or apply online in minutes.</p>
           <div className="mt-6 flex flex-wrap gap-3">
             <Button href="/admission/apply" variant="gold">Start application</Button>
             <Button href="/admission/track" variant="outline" className="border-white/30 bg-white/10 text-white">Track status</Button>

@@ -110,11 +110,14 @@ Replace the mock confirm in `/api/fees/pay` with Razorpay / Cashfree order creat
 
 Update in `src/lib/utils.ts` → `INSTITUTE` and Admin → Settings.
 
-- Campus: 2nd Floor, Sevoke Road, Near City Centre, Siliguri, Darjeeling, West Bengal 734001
-- Phone: +91 353 250 4100
-- WhatsApp: +91 98765 43210
-- Email: admissions@nsisiliguri.edu.in
-- Website: www.nsisiliguri.edu.in
+Official details taken from the institute Facebook page:
+
+- Campus: 2/1, Gopa Sarkar Street, Baghajatin Colony, Siliguri, Darjeeling, West Bengal 734003
+- Phone / WhatsApp: +91 85091 95848
+- Email: thevoiceofsiliguri@gmail.com
+- Website: [sites.google.com/view/www-northernskillinstitute-com/home](https://sites.google.com/view/www-northernskillinstitute-com/home)
+- Facebook: [Northern skill institute siliguri](https://www.facebook.com/profile.php?id=61593004019053)
+- Unit of: The Voice of Siliguri & Darjeeling News
 
 Logo / seal / campus photography live in `public/brand/`.
 

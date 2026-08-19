@@ -9,8 +9,8 @@ export const LOCALES: { id: Locale; label: string; native: string }[] = [
 const dict = {
   en: {
     institute: "Northern Skill Institute Siliguri",
-    tagline: "Learn Skills • Build Careers • Shape Your Future",
-    subbrand: "Education • Skill Development • Career",
+    tagline: "Your Gateway to Higher Education & Professional Skills",
+    subbrand: "Empowering Skills, Building Futures",
     applyNow: "Apply Now",
     exploreCourses: "Explore Courses",
     login: "Login",
@@ -61,8 +61,8 @@ const dict = {
   },
   hi: {
     institute: "नॉर्दन स्किल इंस्टिट्यूट सिलीगुड़ी",
-    tagline: "कौशल सीखें • करियर बनाएँ • भविष्य संवारें",
-    subbrand: "शिक्षा • कौशल विकास • करियर",
+    tagline: "उच्च शिक्षा और व्यावसायिक कौशल का द्वार",
+    subbrand: "कौशल सशक्त करें, भविष्य बनाएँ",
     applyNow: "अभी आवेदन करें",
     exploreCourses: "कोर्स देखें",
     login: "लॉगिन",
@@ -113,8 +113,8 @@ const dict = {
   },
   bn: {
     institute: "নর্দার্ন স্কিল ইনস্টিটিউট শিলিগুড়ি",
-    tagline: "দক্ষতা শিখুন • ক্যারিয়ার গড়ুন • ভবিষ্যৎ গড়ুন",
-    subbrand: "শিক্ষা • দক্ষতা উন্নয়ন • ক্যারিয়ার",
+    tagline: "উচ্চশিক্ষা ও পেশাগত দক্ষতার দ্বার",
+    subbrand: "দক্ষতা বাড়ান, ভবিষ্যৎ গড়ুন",
     applyNow: "এখনই আবেদন করুন",
     exploreCourses: "কোর্স দেখুন",
     login: "লগইন",

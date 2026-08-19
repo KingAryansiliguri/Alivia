@@ -29,7 +29,7 @@ export default function ContactPage() {
           title="NSI Siliguri map"
           className="h-80 w-full"
           loading="lazy"
-          src="https://maps.google.com/maps?q=Sevoke%20Road%20Siliguri&t=&z=14&ie=UTF8&iwloc=&output=embed"
+          src="https://maps.google.com/maps?q=Baghajatin%20Colony%20Siliguri%20734003&t=&z=15&ie=UTF8&iwloc=&output=embed"
         />
       </div>
       <div className="nsi-container mb-12 flex flex-wrap gap-3">

@@ -10,7 +10,7 @@ export function PublicFooter() {
         <div className="md:col-span-1">
           <Logo light />
           <p className="mt-4 text-sm leading-relaxed text-slate-400">
-            {INSTITUTE.tagline}. Hybrid skill education from the gateway of North-East India.
+            {INSTITUTE.tagline}. {INSTITUTE.unitOf}.
           </p>
           <p className="mt-3 text-[11px] uppercase tracking-[0.18em] text-nsi-sand">{INSTITUTE.subbrand}</p>
           <div className="mt-4 flex gap-2">

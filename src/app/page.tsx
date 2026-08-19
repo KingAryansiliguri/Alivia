@@ -44,7 +44,7 @@ export default async function HomePage() {
 
   const why = [
     { icon: HeartPulse, title: "Healthcare-ready labs", text: "Skills labs and hospital-tied practicals for paramedical and hospital management students." },
-    { icon: Laptop, title: "Online + offline", text: "Attend theory from home and come to Sevoke Road for practicals, exams and mentoring." },
+    { icon: Laptop, title: "Online + offline", text: "Attend theory from home and come to Baghajatin Colony for practicals, exams and mentoring." },
     { icon: ShieldCheck, title: "Verified certificates", text: "Every NSI certificate carries a number and QR code the public can verify." },
     { icon: Globe2, title: "Languages that include you", text: "English classrooms with Hindi and Bengali support — built for North Bengal." },
   ];
@@ -76,7 +76,7 @@ export default async function HomePage() {
             </h1>
             <p className="mt-4 max-w-xl text-base text-white/80 sm:text-lg">{INSTITUTE.tagline}</p>
             <p className="mt-2 text-sm text-white/70">
-              Professional diplomas and certificates in hospital management, paramedical sciences, IT and vocational skills — with a campus in the foothills and classrooms that travel with you.
+              College courses (UG & PG), paramedical, computer & IT, skill development, spoken English and job-oriented training — a unit of The Voice of Siliguri & Darjeeling News.
             </p>
             <form action="/courses" className="mt-6 flex max-w-lg items-center gap-2 rounded-2xl bg-white p-1.5 shadow-lift">
               <Search className="ml-3 h-4 w-4 text-slate-400" />
@@ -92,7 +92,7 @@ export default async function HomePage() {
               </Button>
             </div>
             <div className="mt-6 flex flex-wrap items-center gap-4 text-xs text-white/70">
-              <span className="inline-flex items-center gap-1"><MapPin className="h-3.5 w-3.5 text-nsi-gold" /> Sevoke Road, Siliguri</span>
+              <span className="inline-flex items-center gap-1"><MapPin className="h-3.5 w-3.5 text-nsi-gold" /> Baghajatin Colony, Siliguri</span>
               <span className="inline-flex items-center gap-1"><Clock className="h-3.5 w-3.5 text-nsi-gold" /> {INSTITUTE.hours}</span>
               <span className="inline-flex items-center gap-1"><Sparkles className="h-3.5 w-3.5 text-nsi-gold" /> Hybrid batches open</span>
             </div>
@@ -182,12 +182,12 @@ export default async function HomePage() {
         <div className="nsi-container grid gap-10 py-14 lg:grid-cols-2">
           <div>
             <p className="nsi-kicker text-nsi-sand">Why NSI</p>
-            <h2 className="mt-2 font-display text-3xl font-semibold sm:text-4xl">A trustworthy institute for first-generation careers</h2>
+            <h2 className="mt-2 font-display text-3xl font-semibold sm:text-4xl">Empowering futures, building careers</h2>
             <p className="mt-3 text-white/70">
-              We built NSI for students from Siliguri, the Dooars, the hills and the Northeast corridor who want a skill, a certificate they can verify, and a teacher who will pick up the phone.
+              Northern Skill Institute, Siliguri — your gateway to higher education and professional skills. Quality classrooms, experienced faculty and placement support from Baghajatin Colony.
             </p>
             <ul className="mt-6 space-y-3 text-sm">
-              {["Industry-mapped syllabus", "Installment-friendly fees", "Digital ID, receipts and certificates", "Admission counsellor on WhatsApp"].map((x) => (
+              {["Quality education & experienced faculty", "Career-focused UG, PG and skill courses", "100% placement support", "Affordable fees • practical training"].map((x) => (
                 <li key={x} className="flex items-center gap-2">
                   <CheckCircle2 className="h-4 w-4 text-nsi-gold" /> {x}
                 </li>
@@ -228,9 +228,9 @@ export default async function HomePage() {
           <h2 className="nsi-title mt-1">Upcoming & offers</h2>
           <div className="mt-5 space-y-3">
             <div className="rounded-2xl bg-gradient-to-br from-teal-700 to-nsi-navy p-5 text-white shadow-card">
-              <p className="text-xs uppercase tracking-[0.2em] text-nsi-sand">Limited period</p>
-              <p className="mt-2 font-display text-2xl">₹2,000 early-bird on selected diplomas</p>
-              <p className="mt-2 text-sm text-white/75">Valid on Hospital Management, DMLT and DCA applications submitted before 15 September 2026.</p>
+              <p className="text-xs uppercase tracking-[0.2em] text-nsi-sand">Admissions open</p>
+              <p className="mt-2 font-display text-2xl">UG, PG, paramedical & skill courses</p>
+              <p className="mt-2 text-sm text-white/75">Affordable fees, practical training and placement support. Call or WhatsApp {INSTITUTE.whatsapp}.</p>
               <Button href="/admission/apply" variant="gold" className="mt-4">Claim offer</Button>
             </div>
             {events.map((e) => (
