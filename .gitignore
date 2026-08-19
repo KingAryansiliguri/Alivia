@@ -8,6 +8,8 @@ dist
 .env*.local
 prisma/dev.db
 prisma/dev.db-journal
+prisma/dev.db-wal
+prisma/dev.db-shm
 public/uploads/*
 !public/uploads/.gitkeep
 .vercel
